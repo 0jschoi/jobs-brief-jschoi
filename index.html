@@ -70,7 +70,7 @@ header{display:flex;flex-direction:column;gap:6px}
 .evalgrid div{border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
 tr.isnew td:first-child{box-shadow:inset 3px 0 0 var(--steel)}
 .tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.overview{width:100%;border-collapse:collapse;font-size:.86rem;min-width:1060px}
+.overview{width:100%;border-collapse:collapse;font-size:.86rem;min-width:1000px}
 .overview .evals{display:flex;flex-wrap:wrap;gap:4px;min-width:150px}
 .overview th{text-align:left;font-size:.75rem;color:var(--muted);font-weight:600;padding:10px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
 .overview td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
@@ -204,6 +204,9 @@ details.badcard{opacity:.7;border-left:4px solid #999}
 .commutesect{border-top:1px dashed var(--line);padding-top:12px}
 #tip{position:fixed;z-index:50;max-width:380px;pointer-events:none;background:var(--ink);color:var(--surface);font-size:.8rem;line-height:1.5;padding:8px 10px;border-radius:6px;white-space:pre-line;box-shadow:0 4px 14px rgba(0,0,0,.18);display:none}
 .overview td[data-tip]{cursor:help}
+.overview td.salcell{width:1%;font-size:.8rem}
+.overview td.loccell{min-width:135px;max-width:160px;font-size:.82rem}
+.overview td.salcell{font-size:.78rem}
 
 </style>
 
@@ -537,7 +540,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "dutySum": "현대차그룹 싱크탱크 조직에서 국내외 정책 변화 분석, 모빌리티·로봇 산업 정책 영향 연구, 정책 솔루션 발굴·대외 건의, 연구보고서 작성",
    "match": "정책·산업 조사 연구 3년 이상과 민간연구소 경력 우대가 그대로 맞고, 연구보고서·정부 과제 발굴·건의 업무가 국책사업 기획 경력과 같은 일입니다.",
    "lack": "비즈니스 영어 실무와 경제·정책 전공이 약하고, 모빌리티 산업정책 직접 연구 경험은 보완이 필요합니다.",
-   "pin": true
+   "pin": true,
+   "loc": "서울 서초구 양재동"
   },
   {
    "fit": "상",
@@ -827,7 +831,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    },
    "match": "전사 중장기 전략체계 수립과 회의체 운영이 지금 하는 과학기술 전략기획 업무와 거의 같고, 경력 3년 요건도 넉넉히 맞습니다. 자동차 부품이라는 공학 산업입니다.",
    "lack": "상장사·대기업 사업전략, 재무제표 분석, 자동차 애프터마켓·물류 산업 경험이 없습니다. 출근이 1시간 20분 이상입니다.",
-   "applied": "2026-11-15"
+   "applied": "2026-11-15",
+   "loc": "서울 송파구 신천동"
   },
   {
    "fit": "상",
@@ -1080,7 +1085,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
      ]
     ]
    },
-   "lack": "경력 5년 요건에 8개월 부족하고, CEO 스태프 경험과 미국 시장 업무 경험이 없으며, 영어 협의 수준 확인이 필요합니다."
+   "lack": "경력 5년 요건에 8개월 부족하고, CEO 스태프 경험과 미국 시장 업무 경험이 없으며, 영어 협의 수준 확인이 필요합니다.",
+   "loc": "서울 종로구 원남동"
   },
   {
    "fit": "상",
@@ -1284,7 +1290,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "화학생명공학 전공이 '화학·재료 공학 전공자' 요건에 맞고, 연구기관·대학 네트워크 관리와 사업화 로드맵 작성은 지금 하는 국책과제 기획 그대로입니다.",
-   "lack": "경력 5년에 8개월 부족해 기계연 경력을 붙여야 하고, M&A·지분투자 재무모델링과 실사 경험이 없습니다."
+   "lack": "경력 5년에 8개월 부족해 기계연 경력을 붙여야 하고, M&A·지분투자 재무모델링과 실사 경험이 없습니다.",
+   "loc": "서울 중구 (동 비공개)"
   },
   {
    "fit": "중",
@@ -1499,7 +1506,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "반도체·배터리 같은 공학 제품 물류가 주력이라 공학 산업과 이어지고, 중장기 전략 수립과 신규 사업 타당성 검토 경험을 전략본부 업무에 쓸 수 있습니다.",
-   "lack": "경력 5년에 8개월 부족하고, 물류 산업 경험이 없으며, 상세 업무가 이미지로만 공개돼 직접 확인이 필요합니다."
+   "lack": "경력 5년에 8개월 부족하고, 물류 산업 경험이 없으며, 상세 업무가 이미지로만 공개돼 직접 확인이 필요합니다.",
+   "loc": "성남 분당구 정자동"
   },
   {
    "fit": "중",
@@ -1745,7 +1753,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
      ]
     ]
    },
-   "lack": "PMI·M&A 딜 실무와 대기업 전략실 경력이 없고, 경력 5년 요건에 8개월 부족하며, 직원 평점과 최근 실적(영업적자)이 약합니다."
+   "lack": "PMI·M&A 딜 실무와 대기업 전략실 경력이 없고, 경력 5년 요건에 8개월 부족하며, 직원 평점과 최근 실적(영업적자)이 약합니다.",
+   "loc": "서울 중구 수표동"
   },
   {
    "fit": "중",
@@ -1943,7 +1952,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "added": "2026-11-02 17:59",
-   "lack": "명시 전공(회계·경영·산공)이 아니고 경력 5년 요건에 8개월 부족하며, 농기계 산업 경험이 없습니다."
+   "lack": "명시 전공(회계·경영·산공)이 아니고 경력 5년 요건에 8개월 부족하며, 농기계 산업 경험이 없습니다.",
+   "loc": "서울 용산구 동빙고동 (추정)"
   },
   {
    "fit": "상",
@@ -2211,7 +2221,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
      ]
     ]
    },
-   "lack": "공시·이사회·IR 등 상장사 거버넌스 업무와 M&A 실무 경험이 없습니다."
+   "lack": "공시·이사회·IR 등 상장사 거버넌스 업무와 M&A 실무 경험이 없습니다.",
+   "loc": "서울 중구 수표동"
   },
   {
    "fit": "중",
@@ -2467,7 +2478,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "신규 사업 시장조사·사업모델·타당성 분석이 지금 하는 신규 과제 발굴·수요조사 경험과 그대로 겹치고, 경력 2년 요건도 넉넉히 채웁니다.",
-   "lack": "OPIc AL 이상 영어 말하기 등급이 필요하고, 신사업 분야가 건자재·식량이라 공학 전공과는 거리가 있으며, 해외 사업 경험이 없습니다."
+   "lack": "OPIc AL 이상 영어 말하기 등급이 필요하고, 신사업 분야가 건자재·식량이라 공학 전공과는 거리가 있으며, 해외 사업 경험이 없습니다.",
+   "loc": "서울 종로구 신문로2가"
   },
   {
    "fit": "중",
@@ -2706,7 +2718,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "조선·에너지 산업이고, 신사업·사업계획 수립과 KPI 관리가 지금 하는 기획 업무와 맞습니다.",
-   "lack": "경력 연수·세부 요건이 공고에 없어 채용 사이트 확인이 필요하고, 영어 말하기 성적이 있어야 합니다. 상시 채용입니다."
+   "lack": "경력 연수·세부 요건이 공고에 없어 채용 사이트 확인이 필요하고, 영어 말하기 성적이 있어야 합니다. 상시 채용입니다.",
+   "loc": "성남 분당구 정자동"
   },
   {
    "fit": "중",
@@ -2955,7 +2968,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
      ]
     ]
    },
-   "lack": "필수 요건인 배터리·배터리 소재 사업 경력이 없고, 원료 소싱·JV 경험도 없으며, 경력 5년 요건에 8개월 부족합니다."
+   "lack": "필수 요건인 배터리·배터리 소재 사업 경력이 없고, 원료 소싱·JV 경험도 없으며, 경력 5년 요건에 8개월 부족합니다.",
+   "loc": "서울 용산구 한강로2가"
   },
   {
    "fit": "중",
@@ -3211,7 +3225,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "이공계 학위 필수 요건을 화학생명공학으로 채우고, 신사업 발굴과 중장기 전략 수립은 지금 하는 신규 과제·로드맵 기획 경험과 맞습니다.",
-   "lack": "반도체 장비 B2B 영업전략 경험이 없고, 블라인드 평균 연봉 5,000만이라 희망선보다 낮을 수 있으며, 대중교통 출근은 1시간 40분이 넘습니다."
+   "lack": "반도체 장비 B2B 영업전략 경험이 없고, 블라인드 평균 연봉 5,000만이라 희망선보다 낮을 수 있으며, 대중교통 출근은 1시간 40분이 넘습니다.",
+   "loc": "수원 영통구 이의동"
   },
   {
    "fit": "중",
@@ -3494,7 +3509,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
      "https://www.teamblind.com/kr/company/%EC%9D%B4%EB%85%B9%EC%8A%A4%EC%B2%A8%EB%8B%A8%EC%86%8C%EC%9E%AC/reviews"
     ],
     "at": "2026-11-08"
-   }
+   },
+   "loc": "성남 수정구 금토동"
   },
   {
    "fit": "중",
@@ -3698,7 +3714,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    },
    "match": "화공 전공과 신규 사업·기술 기획 경험이 반도체 소재 사업개발과 맞고, 경력 요건도 충족합니다.",
-   "lack": "반도체 소재 영업·사업개발 실무 경험이 없고, 상세 업무가 공개되지 않아 맞는 정도를 판단하기 어렵습니다."
+   "lack": "반도체 소재 영업·사업개발 실무 경험이 없고, 상세 업무가 공개되지 않아 맞는 정도를 판단하기 어렵습니다.",
+   "loc": "성남 분당구 (판교, 동 비공개)"
   },
   {
    "fit": "중",
@@ -3871,7 +3888,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "dutySum": "방산·ICT 사업개발, 수주활동 지원 (사람인 키워드: 사업개발·전략기획·시장조사·AI)",
    "match": "방산·우주 시험 인프라 기획(복합빔·SREF)과 제안서 97건 경험이 '사업개발·수주 지원'과 바로 이어집니다. 기업 언어로는 수요 검증·수주 파이프라인 관리 경험입니다.",
    "lack": "경력 5년에 8개월 부족, 상세 요건은 아직 확인 못 했습니다.",
-   "applied": "2026-11-15"
+   "applied": "2026-11-15",
+   "loc": "서울 중구 장교동 (추정)"
   },
   {
    "fit": "중",
@@ -4024,7 +4042,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-11-13 07:02",
    "dutySum": "중장기 전략·항공기 Fleet Plan 수립, 시장·경쟁사 분석, KPI·경영회의 운영, 사업계획(손익·재무상태·현금흐름)·예산 편성·분석",
    "match": "중장기 전략·KPI·예산 업무가 국책과제 기획과 경영전략실 경험에 그대로 맞고, 경력 요건(2년↑)도 충족합니다. 출근이 가장 가까운 편입니다.",
-   "lack": "공학 산업이 아니라 항공 물류이고, 재무제표 기반 사업계획과 Fleet Plan 경험이 없습니다. 공인영어 성적이 필요합니다."
+   "lack": "공학 산업이 아니라 항공 물류이고, 재무제표 기반 사업계획과 Fleet Plan 경험이 없습니다. 공인영어 성적이 필요합니다.",
+   "loc": "서울 강서구 (동 미확인)"
   },
   {
    "fit": "중상",
@@ -4183,7 +4202,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "dutySum": "해외 파트너 Governance Meeting 운영, 일정·마일스톤 관리, 부서 간 조율, 이슈·리스크 관리, OPEX/CAPEX 관리",
    "match": "연차가 맞고, 일정·사업비·이해관계자 관리 업무가 국책사업 기획·관리 경력과 거의 그대로 겹칩니다. 근무지가 송도라 인천에서 가깝습니다.",
    "lack": "해외 파트너십·영어 실무 경험과 바이오 산업 경력이 없습니다.",
-   "applied": "2026-11-16"
+   "applied": "2026-11-16",
+   "loc": "인천 연수구 송도동"
   },
   {
    "fit": "중",
@@ -4390,7 +4410,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-11-26 07:05",
    "dutySum": "중장기 전략, 예산·손익 관리, 시장 분석, 신사업 검토, 경영진 보고",
    "match": "전략기획·예산·실적 분석 업무가 경력과 잘 맞고 연차 요건도 충족합니다.",
-   "lack": "외식·프랜차이즈 경험이 없고 공학 산업이 아니며, 통근이 깁니다."
+   "lack": "외식·프랜차이즈 경험이 없고 공학 산업이 아니며, 통근이 깁니다.",
+   "loc": "서울 송파구 문정동"
   },
   {
    "fit": "중",
@@ -4567,7 +4588,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    ],
    "added": "2026-12-01 16:15",
-   "lack": "경력 상한 3년 이하를 넘고, 요구 전공(회계·경영·산업공학)이 아니며, 제조업 관리회계 경험이 없습니다."
+   "lack": "경력 상한 3년 이하를 넘고, 요구 전공(회계·경영·산업공학)이 아니며, 제조업 관리회계 경험이 없습니다.",
+   "loc": "서울 용산구 동빙고동 (추정)"
   },
   {
    "fit": "중",
@@ -4774,7 +4796,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    ],
    "added": "2026-12-01 16:25",
-   "lack": "경력 8년 이상 요건에 크게 못 미치고, 그룹 계열사·제조업 경영관리 경험이 없습니다."
+   "lack": "경력 8년 이상 요건에 크게 못 미치고, 그룹 계열사·제조업 경영관리 경험이 없습니다.",
+   "loc": "안양 동안구 관양동"
   },
   {
    "fit": "중",
@@ -4960,7 +4983,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    ],
    "added": "2026-12-01 16:25",
-   "lack": "기획 경력 6년 이상 요건에 못 미치고, M&A·투자 검토 경험은 없습니다."
+   "lack": "기획 경력 6년 이상 요건에 못 미치고, M&A·투자 검토 경험은 없습니다.",
+   "loc": "서울 중구 서소문동"
   },
   {
    "fit": "상",
@@ -5167,7 +5191,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
     ]
    ],
    "added": "2026-12-01 16:30",
-   "lack": "공시·내부통제·SAP 경험이 없고, IT 서비스 업종이라 선호 산업(공학 제조업)과 다릅니다."
+   "lack": "공시·내부통제·SAP 경험이 없고, IT 서비스 업종이라 선호 산업(공학 제조업)과 다릅니다.",
+   "loc": "서울 종로구 연지동"
   },
   {
    "fit": "중",
@@ -5359,7 +5384,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-02 07:20",
    "dutySum": "M&A·전략적 투자 검토, 기업가치 평가·투자 타당성, 투자위원회 보고, PMI",
    "match": "투자 타당성 검토와 경제성 분석(B/C·NPV), 경영진 보고 경험이 핵심 업무와 맞고, 화공 전공이 석유화학 우대와 연결됩니다.",
-   "lack": "M&A 실사·기업가치 평가·거래구조 설계 같은 재무 실무 경험이 없고, 회사명이 공개되지 않았습니다."
+   "lack": "M&A 실사·기업가치 평가·거래구조 설계 같은 재무 실무 경험이 없고, 회사명이 공개되지 않았습니다.",
+   "loc": "서울 중구 장충동2가"
   },
   {
    "fit": "상",
@@ -5556,7 +5582,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-03 07:30",
    "dutySum": "신사업 발굴·영업전략, 중장기 경영전략, 신규 사업 인큐베이팅, 그룹 현안 대응",
    "match": "이공계(화공) 학위 필수 조건을 맞추고, 국책사업 신규 기획·타당성 분석과 경영전략실 경험이 핵심 업무와 바로 이어집니다. 공학 제조업이라 목표 산업과도 맞습니다.",
-   "lack": "반도체 장비 산업 실무와 신사업 운영 경험이 없고, 영어 실력 증빙이 약합니다."
+   "lack": "반도체 장비 산업 실무와 신사업 운영 경험이 없고, 영어 실력 증빙이 약합니다.",
+   "loc": "과천 갈현동"
   },
   {
    "fit": "중",
@@ -5763,7 +5790,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-03 07:30",
    "dutySum": "중장기 성장전략, 신규 시장 조사·타당성 검토, 정부 지원사업 발굴, 프로세스 개선",
    "match": "신규 시장 타당성 검토와 정부 지원사업 발굴이 국책사업 기획 경험과 정확히 맞고, 데이터 분석 자격증 우대도 충족합니다.",
-   "lack": "보안 산업 경험과 경영컨설팅 경력이 없습니다."
+   "lack": "보안 산업 경험과 경영컨설팅 경력이 없습니다.",
+   "loc": "성남 분당구 삼평동"
   },
   {
    "fit": "중",
@@ -5965,7 +5993,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-03 07:30",
    "dutySum": "중장기 경영전략·사업계획, 사업부문 성과 분석, 콘텐트 수익성 분석, 의사결정 지원",
    "match": "경영전략·사업계획 수립과 경영진 보고 경험이 핵심 업무와 맞고 경력 요건도 충족합니다.",
-   "lack": "미디어 산업 경험이 없어 필수 요건 일부를 못 맞추고, 콘텐트 수익성 분석 경험이 없습니다."
+   "lack": "미디어 산업 경험이 없어 필수 요건 일부를 못 맞추고, 콘텐트 수익성 분석 경험이 없습니다.",
+   "loc": "서울 마포구 상암동"
   },
   {
    "fit": "중",
@@ -6127,7 +6156,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-04 07:35",
    "dutySum": "경영전략·경영기획 (상세 업무는 공고 이미지에서 확인 필요)",
    "match": "경력 요건을 충족하고, 경영전략실 경험과 도로 인프라(블라인드존) 기획 경험이 회사 사업과 이어집니다.",
-   "lack": "상세 업무를 확인하지 못했고, 정보통신·교통 시스템 산업 실무 경험은 없습니다."
+   "lack": "상세 업무를 확인하지 못했고, 정보통신·교통 시스템 산업 실무 경험은 없습니다.",
+   "loc": "용인 기흥구 구갈동"
   },
   {
    "fit": "중",
@@ -6294,7 +6324,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-04 07:35",
    "dutySum": "수소 사업기획·사업개발·전략기획 (상세 요강 미확인)",
    "match": "화공 전공과 에너지·원자력 인프라 기획 경험이 수소 사업기획과 이어지고, 목표 산업(에너지)과 맞습니다.",
-   "lack": "경력 5년 요건에 6개월 모자라고, 수소 산업 실무 경험이 없습니다."
+   "lack": "경력 5년 요건에 6개월 모자라고, 수소 산업 실무 경험이 없습니다.",
+   "loc": "서울 (구 비공개)"
   },
   {
    "fit": "상",
@@ -6505,7 +6536,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-05 07:40",
    "dutySum": "전사 손익 관리, 연간·중장기 사업계획, KPI 관리, 신규 투자 타당성 검토, 예산 통제",
    "match": "사업계획·KPI·예산 관리와 신규 투자 타당성 검토가 경영전략실과 국책사업 경제성 분석 경험에 그대로 맞고, 경력 요건과 신사업 우대도 충족합니다.",
-   "lack": "회사 전체 손익과 재무제표 분석 실무가 약하고, 무역·상사업 경험이 없습니다."
+   "lack": "회사 전체 손익과 재무제표 분석 실무가 약하고, 무역·상사업 경험이 없습니다.",
+   "loc": "서울 강남구 대치동"
   },
   {
    "fit": "중",
@@ -6692,7 +6724,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-05 07:40",
    "dutySum": "중장기 전략·실행 점검, 사업계획·예산·KPI, 투자·M&A 사후관리, 정기 회의 운영",
    "match": "중장기 전략, 사업계획·예산·KPI, 회의 운영이 경영전략실 경험과 그대로 맞습니다.",
-   "lack": "경력 5년에 6개월 모자라고, 외식·소비재 업종 경험이 없습니다."
+   "lack": "경력 5년에 6개월 모자라고, 외식·소비재 업종 경험이 없습니다.",
+   "loc": "서울 강남구 삼성동"
   },
   {
    "fit": "중",
@@ -6879,7 +6912,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "added": "2026-12-05 07:40",
    "dutySum": "중장기 전략·사업계획, 매출·손익 KPI 관리, 출점 타당성 분석, 경영실적 보고",
    "match": "사업계획·KPI 관리와 출점 타당성 분석이 경영전략실·경제성 분석 경험과 맞고 경력 요건도 충분합니다.",
-   "lack": "교육 산업 경험이 없고, 목표 산업(공학 계열)과 거리가 멉니다."
+   "lack": "교육 산업 경험이 없고, 목표 산업(공학 계열)과 거리가 멉니다.",
+   "loc": "서울 송파구 문정동"
   },
   {
    "fit": "상",
@@ -7082,7 +7116,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    "dutySum": "전사 사업계획·현안 분석, 경영진 보고·회의, KPI·리스크 관리, 신사업 검토, 그룹·이사회 대응",
    "match": "사업계획·KPI·경영진 보고·신사업 검토가 경영전략실 경험과 맞고, ADsP·생성형 AI 우대를 충족합니다.",
    "lack": "경력 5년에 6개월 모자라고, SAP·이사회 업무 경험이 없습니다.",
-   "applied": "2026-12-06"
+   "applied": "2026-12-06",
+   "loc": "서울 서초구 (우면동 추정)"
   },
   {
    "fit": "중",
@@ -7269,7 +7304,8 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    ],
    "added": "2026-12-06 21:55",
    "lack": "경력 5년에 6개월 모자라고, 영어 필수 요건 증빙이 약합니다.",
-   "applied": "2026-12-06"
+   "applied": "2026-12-06",
+   "loc": "서울 용산구 동빙고동 (추정)"
   },
   {
    "fit": "중",
@@ -7446,10 +7482,11 @@ details.badcard{opacity:.7;border-left:4px solid #999}
    ],
    "added": "2026-12-06 22:15",
    "lack": "필수 요건인 M&A·JV 실무 경력과 리사이클링 사업 검토 경험이 없습니다.",
-   "applied": "2026-12-06"
+   "applied": "2026-12-06",
+   "loc": "서울 용산구 (한강로2가 추정)"
   }
  ],
- "updatedAt": "2026-12-06 22:15",
+ "updatedAt": "2026-12-06 22:25",
  "updates": [
   {
    "at": "2026-10-23 10:40",
@@ -8072,11 +8109,12 @@ details.badcard{opacity:.7;border-left:4px solid #999}
       fill(d.jobs[i],i,k);
     }));
   }
+  function salHtml(r){const m=String(r).match(/^(.*?)\s*(\(.*\))$/);return m?esc(m[1])+'<div class="sub">'+esc(m[2])+'</div>':esc(r)}
   function overview(d){
     const t=document.getElementById('overview');
     if(!d.jobs.length){t.innerHTML='';return}
     const cnt=(rows,k)=>(rows||[]).filter(r=>r[1]===k).length;
-    t.innerHTML=`<thead><tr><th>#</th><th>중요도</th><th>회사 · 포지션</th><th>주요 담당업무 (공고 원문)</th><th>회사 평가</th><th>적합도</th><th>요건</th><th>강점 업무</th><th>예상 연봉</th><th>출근 (추천 동네)</th><th>마감</th></tr></thead><tbody>`+
+    t.innerHTML=`<thead><tr><th>#</th><th>중요도</th><th>회사 · 포지션</th><th>주요 담당업무 (공고 원문)</th><th>회사 평가</th><th>적합도</th><th>요건</th><th>강점 업무</th><th>예상 연봉</th><th>위치 (구·동)</th><th>마감</th></tr></thead><tbody>`+
       d.jobs.map((j,i)=>{const o=j.homeOpts[0],H0=D.homes[o.home];
         const bad=cnt(j.reqs,'미충족'),mid=cnt(j.reqs,'경계');
         const req=bad?`<span class="tag bad">미충족 ${bad}</span>`:(mid?`<span class="tag mid">경계 ${mid}</span>`:`<span class="tag good">모두 충족</span>`);
@@ -8093,7 +8131,7 @@ details.badcard{opacity:.7;border-left:4px solid #999}
         const tipDl=j.deadline+(dueAt(j)!==null?'\n'+ddayTxt(dleft(j))+' · '+remainTxt(j):'\n마감 없음 (상시)');
         const evs=j.eval?Object.keys(EVL).map(k=>j.eval[k]?`<span class="tag ${evtag(j.eval[k][0])}" aria-label="${EVL[k]} ${esc(j.eval[k][0])}">${EVL[k][0]}</span>`:'').join(''):'<span class="sub">-</span>';
         const sep=isApp(j)&&(i===0||!isApp(d.jobs[i-1]))?`<tr class="appsep"><td colspan="11">내가 지원한 공고 · 마감이 지나도 여기 남겨 둡니다</td></tr>`:(isBad(j)&&(i===0||!isBad(d.jobs[i-1]))?`<tr class="appsep badsep"><td colspan="11">부적합 표시한 공고 · 마감이 지나면 목록에서 빠집니다</td></tr>`:'');
-        return sep+`<tr class="row${isNew(j)&&!isApp(j)?' isnew':''}${isSoon(j)&&!isApp(j)?' soonrow':''}${isApp(j)?' approw':''}${isBad(j)?' badrow':''}" data-i="${i}" tabindex="0"><td class="num2">${i+1}</td><td class="ckcell" data-gno="${gno(j)}">${ckHtml(gno(j))}</td><td style="min-width:170px" data-tip="${T(tipCo)}"><a class="colink" href="${esc(j.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><div class="co">${esc(j.company)}${j.pin?'<span class="pinb">최우선</span>':''}${isNew(j)?'<span class="newb">NEW</span>':''}${resBadge(j)}</div><div class="sub">${esc(j.title)}</div></a></td><td style="min-width:190px" data-tip="${T(tipDu)}">${esc(j.dutySum||'')}</td><td class="evcell" data-tip="${T([tipEv,tipRt].filter(Boolean).join('\n\n'))}"><div class="evmini">${evs}</div>${rtMini(j)}</td><td data-tip="${T(tipFit)}"><span class="pill ${j.fit}">${j.fit}</span></td><td data-tip="${T(tipRq)}">${req}</td><td class="num2" data-tip="${T(tipSt)}">${cnt(j.duties,'강점')} / ${(j.duties||[]).length}</td><td class="num2" data-tip="${T(tipSa)}">${j.salary?esc(j.salary.range):'-'}</td><td class="num2" data-tip="${T(tipCm)}">${o.transit.min}분 <span class="sub">(${esc(H0.name)})</span><div class="sub">찬규 ${H0.pcar}분</div></td><td class="due" style="white-space:nowrap" data-tip="${T(tipDl)}">${dueHtml(j)}</td></tr>`}).join('')+'</tbody>';
+        return sep+`<tr class="row${isNew(j)&&!isApp(j)?' isnew':''}${isSoon(j)&&!isApp(j)?' soonrow':''}${isApp(j)?' approw':''}${isBad(j)?' badrow':''}" data-i="${i}" tabindex="0"><td class="num2">${i+1}</td><td class="ckcell" data-gno="${gno(j)}">${ckHtml(gno(j))}</td><td style="min-width:170px" data-tip="${T(tipCo)}"><a class="colink" href="${esc(j.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()"><div class="co">${esc(j.company)}${j.pin?'<span class="pinb">최우선</span>':''}${isNew(j)?'<span class="newb">NEW</span>':''}${resBadge(j)}</div><div class="sub">${esc(j.title)}</div></a></td><td style="min-width:190px" data-tip="${T(tipDu)}">${esc(j.dutySum||'')}</td><td class="evcell" data-tip="${T([tipEv,tipRt].filter(Boolean).join('\n\n'))}"><div class="evmini">${evs}</div>${rtMini(j)}</td><td data-tip="${T(tipFit)}"><span class="pill ${j.fit}">${j.fit}</span></td><td data-tip="${T(tipRq)}">${req}</td><td class="num2" data-tip="${T(tipSt)}">${cnt(j.duties,'강점')} / ${(j.duties||[]).length}</td><td class="num2 salcell" data-tip="${T(tipSa)}">${j.salary?salHtml(j.salary.range):'-'}</td><td class="loccell" data-tip="${T(tipCm)}">${esc(j.loc||j.place||'-')}</td><td class="due" style="white-space:nowrap" data-tip="${T(tipDl)}">${dueHtml(j)}</td></tr>`}).join('')+'</tbody>';
     t.querySelectorAll('tr.row').forEach(r=>{const go=()=>{const c=document.getElementById('job'+r.dataset.i);c.open=true;c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})};r.addEventListener('click',go);r.addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
   }
   function tagcls(t){return ({"강점":"good","충족":"good","연결 가능":"mid","경계":"mid","약함":"bad","미충족":"bad"})[t]||"unk"}
