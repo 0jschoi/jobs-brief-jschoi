@@ -8144,5 +8144,30 @@ details.badcard{opacity:.7;border-left:4px solid #999}
   document.getElementById('certs').innerHTML='<tbody>'+(D.certs||[]).map(c=>`<tr><td><span class="tag unk">${esc(c[1])}</span></td><td>${esc(c[0])}<div class="note">${esc(c[2])}</div></td></tr>`).join('')+'</tbody>';
 })();
 </script>
+
+<script>
+/* 12/14 진선 요청 : 회사 이름 링크는 휴대폰에서 크롬으로 열기 (안드로이드 intent, iOS googlechromes), PC는 그대로 */
+(function(){
+  function chromeUrl(u){
+    var ua=navigator.userAgent||'';
+    if(/Android/i.test(ua)){
+      return 'intent://'+u.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(u)+';end';
+    }
+    if(/iPhone|iPad|iPod/i.test(ua)&&!/CriOS/i.test(ua)){
+      return u.replace(/^https:\/\//,'googlechromes://').replace(/^http:\/\//,'googlechrome://');
+    }
+    return null;
+  }
+  window.__chromeUrl=chromeUrl;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.colink');
+    if(!a)return;
+    var cu=chromeUrl(a.href);
+    if(!cu)return;
+    e.preventDefault();e.stopPropagation();
+    try{window.top.location.href=cu}catch(err){var w=window.open(cu,'_blank');if(!w)location.href=cu}
+  },true);
+})();
+</script>
 </body>
 </html>
